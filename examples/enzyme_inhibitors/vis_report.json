@@ -1,0 +1,14 @@
+{
+ "pass": true,
+ "dir": "gate",
+ "layers": [
+  "frames"
+ ],
+ "counts": {},
+ "secs": 5.3,
+ "sheets": [
+  "vis_sheet.jpg"
+ ],
+ "grade_prompt": "vis_check.GRADE_PROMPT",
+ "errors": []
+}

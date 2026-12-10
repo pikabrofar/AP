@@ -1,0 +1,260 @@
+[
+ {
+  "i": 0,
+  "line": "I'm an enzyme, and I never get used up.",
+  "emotion": "determined",
+  "intensity": 0.7,
+  "hook": true,
+  "twist": false,
+  "echo": false,
+  "emph": [
+   "used"
+  ],
+  "scores": {}
+ },
+ {
+  "i": 1,
+  "line": "See this pocket? That's my active site.",
+  "emotion": "humor",
+  "intensity": 0.6,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {}
+ },
+ {
+  "i": 2,
+  "line": "Only one molecule fits it: my substrate.",
+  "emotion": "tender",
+  "intensity": 0.6,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {}
+ },
+ {
+  "i": 3,
+  "line": "Its shape and charge match mine, almost like a key in a lock.",
+  "emotion": "determined",
+  "intensity": 0.5,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {}
+ },
+ {
+  "i": 4,
+  "line": "When it docks, I squeeze tighter. That's induced fit!",
+  "emotion": "triumph",
+  "intensity": 0.7,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {
+   "triumph": 1
+  }
+ },
+ {
+  "i": 5,
+  "line": "Now I lower the activation energy, so the reaction runs way faster.",
+  "emotion": "awe",
+  "intensity": 0.7,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {
+   "panic": 1
+  }
+ },
+ {
+  "i": 6,
+  "line": "Snap! Two products pop out.",
+  "emotion": "triumph",
+  "intensity": 0.8,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {
+   "triumph": 1
+  }
+ },
+ {
+  "i": 7,
+  "line": "And me? Totally unchanged. Next!",
+  "emotion": "triumph",
+  "intensity": 0.7,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {
+   "triumph": 1
+  }
+ },
+ {
+  "i": 8,
+  "line": "I can do this thousands of times a second.",
+  "emotion": "humor",
+  "intensity": 0.6,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {}
+ },
+ {
+  "i": 9,
+  "line": "But then this guy shows up.",
+  "emotion": "dread",
+  "intensity": 0.6,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {}
+ },
+ {
+  "i": 10,
+  "line": "He looks just like my substrate.",
+  "emotion": "dread",
+  "intensity": 0.5,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {}
+ },
+ {
+  "i": 11,
+  "line": "He sits in my active site and blocks it.",
+  "emotion": "angry",
+  "intensity": 0.6,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {}
+ },
+ {
+  "i": 12,
+  "line": "That's called a competitive inhibitor.",
+  "emotion": "determined",
+  "intensity": 0.5,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {}
+ },
+ {
+  "i": 13,
+  "line": "The fix? Add way more substrate.",
+  "emotion": "determined",
+  "intensity": 0.6,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {}
+ },
+ {
+  "i": 14,
+  "line": "Now substrate wins the race to my pocket, and I'm back to full speed.",
+  "emotion": "triumph",
+  "intensity": 0.7,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {}
+ },
+ {
+  "i": 15,
+  "line": "Then his cousin shows up, and he's sneakier.",
+  "emotion": "shock",
+  "intensity": 0.7,
+  "hook": false,
+  "twist": true,
+  "echo": false,
+  "emph": [
+   "sneakier"
+  ],
+  "scores": {}
+ },
+ {
+  "i": 16,
+  "line": "He grabs my side instead, at the allosteric site.",
+  "emotion": "dread",
+  "intensity": 0.6,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {}
+ },
+ {
+  "i": 17,
+  "line": "My whole shape bends, and my pocket warps.",
+  "emotion": "panic",
+  "intensity": 0.6,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {}
+ },
+ {
+  "i": 18,
+  "line": "That's called a noncompetitive inhibitor.",
+  "emotion": "dread",
+  "intensity": 0.5,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {}
+ },
+ {
+  "i": 19,
+  "line": "Now my pocket is the wrong shape, and more substrate can't fix it.",
+  "emotion": "sad",
+  "intensity": 0.6,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {
+   "dread": 1
+  }
+ },
+ {
+  "i": 20,
+  "line": "So remember for the exam: same spot, competitive. Different spot, noncompetitive.",
+  "emotion": "determined",
+  "intensity": 0.6,
+  "hook": false,
+  "twist": false,
+  "echo": false,
+  "emph": [],
+  "scores": {}
+ },
+ {
+  "i": 21,
+  "line": "I'm an enzyme, and I never get used up. I just get blocked.",
+  "emotion": "humor",
+  "intensity": 0.6,
+  "hook": false,
+  "twist": false,
+  "echo": true,
+  "emph": [
+   "blocked"
+  ],
+  "scores": {}
+ }
+]
