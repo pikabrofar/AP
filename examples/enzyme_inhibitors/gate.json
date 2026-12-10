@@ -2,10 +2,8 @@
  "dir": "gate",
  "pass": true,
  "fails": [],
- "warns": [
-  "W5"
- ],
- "score": 86,
+ "warns": [],
+ "score": 71,
  "fix": [],
  "arm": "CL",
  "band_s": [
@@ -15,8 +13,8 @@
  "flat": [],
  "wps": 4.11,
  "dur_s": 46.3,
- "luma": 129.9,
- "sat": 34.2,
- "first_cut_s": 1.52,
+ "luma": 134.5,
+ "sat": 34.8,
+ "first_cut_s": 18.7,
  "manual": "look at sheet.png row 1: M1 impossible thing >=50% of frame, M2 title=frame 0, M3 a story"
 }

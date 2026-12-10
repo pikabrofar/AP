@@ -6,7 +6,7 @@ Three designs were built for the enzyme Short. Only the third read instantly on 
 | Version | Enzyme design | Verdict |
 |---|---|---|
 | v1-v2 | Gumdrop blob (`molkit.mol(kind="enzyme")`) with two ellipsoid "jaw lobes" on top | Lobes read as **mouse ears**, not a pocket (harsh grade 7.5/10) |
-| v3 | Same blob with C-shaped tube claws (`refs/11_captions_and_label.jpg`, `refs/12_frame0_final_claw_v3.jpg`) | Better, still "a creature with horns"; the fit was not geometric |
+| v3 | Same blob with C-shaped tube claws (`code/ap_scene_claw.py` + `molkit.py`) | Better, still "a creature with horns"; the fit was not geometric |
 | **v4** | **Pac-man disc with a wedge mouth = active site**, substrate = pie wedge whose tip fits the mouth (`code/simplekit.py`, `refs/09_cast_lineup.jpg`) | Shape = function; the fit is obvious from any angle. Shipped direction. |
 
 **Rule: simple geometric silhouettes whose geometry IS the mechanism.** A viewer must understand "fits / doesn't fit / blocked / warped" from the outline alone, with the sound off. Faces add character; silhouettes carry the science.

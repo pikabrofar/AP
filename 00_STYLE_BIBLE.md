@@ -25,6 +25,7 @@ Every number here is what the worked example (`examples/enzyme_inhibitors/`) was
 - After 3 s: about 1/3 static, 1/3 slow push-in, the rest gentle drone moves (orbit <= 30 degrees, rise, pull-out, track a moving object). No whip pans. Big moves only on frame 0 and the final reveal.
 - **Never two moving shots on the same subject back to back.** Alternate: wide mechanism shot -> face reaction close-up -> mechanism.
 - Every shot starts on a spoken word (shot start = word time from `narration.words.json`).
+- **Cuts must read as cuts**: each new shot changes subject size by 2x or more, the subject, or the angle by > 45 degrees. Same-colour hero in the same set at similar framing makes cuts invisible (v4: a scene detector found only 6 of 37 cuts at threshold 0.25).
 - Lenses: 24-28 mm wide/set, 30 mm mechanism, 32-35 mm faces. Depth of field on, f/2.8, focus on the camera target.
 - Subject >= 40% of frame height; the object doing the science (pocket, site, bond) is never cut off by the frame edge.
 

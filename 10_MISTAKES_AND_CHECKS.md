@@ -26,6 +26,7 @@
 | 21 | Keys or personal data committed | Secret/PII scan (section C) before every commit |
 | 22 | Disk filled by frame folders | Delete full/, patch*/, sts/ after publish |
 | 23 | Caption block covering the face (v3 frame 0) | Keep faces above ~58% of frame height in close-ups (captions sit at ~62-68%); check every face shot with captions burned in |
+| 24 | Cuts too similar to register (v4: same blue disc, same set; a cut detector saw the first cut at 18.7 s) | Each cut changes subject size x2+, subject, or angle > 45 deg; scene-detect count (scene > 0.25) >= half the shot count |
 
 ## B. 60-item pre-publish checklist (each needs a yes; command or test given)
 `$V` = the video folder. `S` = `$V/script.txt`, `W` = `$V/narration.words.json`.
@@ -70,7 +71,7 @@
 
 **Camera and render**
 33. Shot count 30-40 for 45-50 s: `python -c "import json;print(len(json.load(open('$V/sts/plan.json'))['shots']))"`
-34. First cut <= 0.8 s: `plan.json` shots[1]
+34. First cut <= 0.8 s and cuts are detectable: `plan.json` shots[1]; `ffmpeg -i $V/final.mp4 -vf "select='gt(scene,0.25)',showinfo" -f null - 2>&1 | grep -c pts_time` >= half the shot count (v4: 6/37 = too soft)
 35. Mean shot 1.2-1.5 s: `end / len(shots)` from plan.json
 36. Face close-up by 3 s: still of the shot starting before 3 s shows a face >= 1/3 width
 37. No two moving shots on the same subject back to back: read the PLAN list
